@@ -3,7 +3,7 @@
 > **AI-powered Microsoft Office Scripts generator, editor, and testing environment.**
 > Built for developers and non-developers who want to automate Excel — without touching Excel's tiny built-in editor.
 
----
+--- 
 
 ## 🧩 The Problem
 

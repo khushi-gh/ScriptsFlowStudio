@@ -2,6 +2,7 @@
 
 # dependencies
 /node_modules
+/SUBMISSION
 /.pnp
 .pnp.*
 .yarn/*

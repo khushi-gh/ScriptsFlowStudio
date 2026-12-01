@@ -31,7 +31,7 @@ A local web application that gives you:
 
 ## 🚀 Demo
 
-![ScriptFlow Studio Dashboard](https://i.imgur.com/placeholder.png)
+![ScriptFlow Studio Dashboard](ScriptFlowStudio.png)
 
 | Page | Description |
 |---|---|
